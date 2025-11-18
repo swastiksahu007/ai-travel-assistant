@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Travel Assistant — Smarter, Easier Travel</title>
+  <meta name="description" content="AI Travel Assistant: personalized itineraries, hidden-fee detection, 24/7 support, eco-stay recommendations — all in one app. Download now." />
+  <meta property="og:title" content="AI Travel Assistant — Smarter, Easier Travel" />
+  <meta property="og:description" content="Personalized itineraries, hidden-cost detection, real-time support and eco-friendly stays — travel with confidence." />
+  <meta property="og:image" content="/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <style>
+    /* Simple, modern responsive styles */
+    :root{--accent:#0f7ef1;--accent-2:#0d6e4a;--muted:#6b7280;--bg:#f8fafc;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f1724;line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;background:linear-gradient(135deg,var(--accent),#6dd3ff);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+    .eyebrow{color:var(--accent);font-weight:700}
+    h1{font-size:32px;margin:10px 0}
+    p.lead{color:var(--muted);margin-bottom:18px}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:white;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-outline{background:white;border:2px solid var(--accent);color:var(--accent);padding:10px 16px;border-radius:10px}
+    .feature-card{background:white;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.06);display:flex;gap:12px;align-items:flex-start}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+    .small{font-size:14px;color:var(--muted)}
+    .app-mock{background:linear-gradient(180deg,#fff,#f1f8ff);border-radius:20px;padding:18px;box-shadow:0 10px 30px rgba(2,6,23,0.06)}
+    .badge-row{display:flex;gap:8px;margin-top:14px}
+    footer{padding:36px 0;color:var(--muted)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .testimonial{background:white;padding:16px;border-radius:12px}
+    .faq dt{font-weight:700;margin-top:12px}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.grid-3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AI</div>
+        <div>
+          <div style="font-weight:800">AI Travel Assistant</div>
+          <div class="small">Smarter travel, zero surprises</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#testimonials">Customers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#download" class="btn">Download</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">End travel stress</div>
+          <h1>Plan, book and travel — all in one smart app.</h1>
+          <p class="lead">Are you tired of switching between apps, comparing prices and finding hidden fees? Meet the AI Travel Assistant: personalized itineraries, hidden-fee detection, 24/7 real-time support and eco-friendly recommendations — everything in one place.</p>
+
+          <div class="cta-row">
+            <button class="btn" onclick="scrollToSection('download')">Download App</button>
+            <button class="btn-outline" onclick="scrollToSection('features')">See Features</button>
+          </div>
+
+          <div class="features" style="margin-top:22px">
+            <div class="feature-card">
+              <div style="font-size:22px">🤖</div>
+              <div>
+                <div style="font-weight:800">Personalized Itineraries</div>
+                <div class="small">AI plans trips based on tastes, budget and travel history.</div>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div style="font-size:22px">🔎</div>
+              <div>
+                <div style="font-weight:800">Hidden-fee Detection</div>
+                <div class="small">We flag extra charges before you book—no surprises.</div>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div style="font-size:22px">🌿</div>
+              <div>
+                <div style="font-weight:800">Eco-friendly Options</div>
+                <div class="small">Find sustainable stays and low-impact activities.</div>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div style="font-size:22px">⏱️</div>
+              <div>
+                <div style="font-weight:800">24/7 Real-time Support</div>
+                <div class="small">Live help for last-minute changes, refunds and local guidance.</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="app-mock">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="font-weight:700">Your trip — 4 days, Tokyo</div>
+            <div class="small">Smart itinerary</div>
+          </div>
+          <hr style="margin:12px 0;border:none;border-top:1px solid #edf2f7" />
+          <div style="display:flex;gap:12px;flex-direction:column">
+            <div style="background:white;padding:12px;border-radius:10px">Day 1: Arrival & Shibuya walk — hotel with <strong>no resort fees</strong> detected</div>
+            <div style="background:white;padding:12px;border-radius:10px">Day 2: Temple tour — eco-friendly stay recommended</div>
+            <div style="background:white;padding:12px;border-radius:10px">Live support: Message us about a delayed flight</div>
+          </div>
+
+          <div class="badge-row">
+            <div style="font-size:12px;background:#fff;padding:8px;border-radius:8px;box-shadow:0 6px 12px rgba(2,6,23,0.04)">App Store</div>
+            <div style="font-size:12px;background:#fff;padding:8px;border-radius:8px;box-shadow:0 6px 12px rgba(2,6,23,0.04)">Google Play</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="features">
+        <h2>Everything you need for stress-free travel</h2>
+        <p class="small">Tailor-made, transparent, trusted.</p>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px">
+          <div style="background:white;padding:18px;border-radius:12px">
+            <h3>Smart Price Comparison</h3>
+            <p class="small">Compare flights, hotels and packages in real-time and surface the lowest total-cost options (including taxes & fees).</p>
+          </div>
+
+          <div style="background:white;padding:18px;border-radius:12px">
+            <h3>Flexible Booking & Change Management</h3>
+            <p class="small">Auto-detect free cancellations, rebook with one tap and get refund guidance.</p>
+          </div>
+
+          <div style="background:white;padding:18px;border-radius:12px">
+            <h3>Local Tips & Safety Alerts</h3>
+            <p class="small">Receive curated local recommendations and real-time safety updates for your destination.</p>
+          </div>
+
+          <div style="background:white;padding:18px;border-radius:12px">
+            <h3>Group Travel Made Easy</h3>
+            <p class="small">Share plans, split costs and vote on activities with friends inside the app.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" style="margin-top:26px">
+        <h2>What early users say</h2>
+        <div class="grid-3" style="margin-top:12px">
+          <div class="testimonial">
+            <div style="font-weight:800">Priya — Solo traveler</div>
+            <div class="small">"Saved me 25% compared to my usual bookings and helped me avoid a hidden resort fee—love it."</div>
+          </div>
+
+          <div class="testimonial">
+            <div style="font-weight:800">Rohit — Family trip</div>
+            <div class="small">"The itinerary suggestions were exactly what my kids liked. Support helped with a last-minute train reschedule."</div>
+          </div>
+
+          <div class="testimonial">
+            <div style="font-weight:800">Maya — Eco-conscious traveler</div>
+            <div class="small">"Finally an app that highlights sustainable stays without compromise on convenience."</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" style="margin-top:26px">
+        <h2>Simple plans</h2>
+        <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <div style="background:white;padding:18px;border-radius:12px;flex:1;min-width:220px">
+            <div style="font-weight:800">Free</div>
+            <div class="small">Basic itinerary, price alerts, chat support (limited)</div>
+            <div style="margin-top:12px"><button class="btn-outline">Start free</button></div>
+          </div>
+
+          <div style="background:linear-gradient(180deg,#fff,#e8f6ff);padding:18px;border-radius:12px;flex:1;min-width:220px;box-shadow:0 12px 30px rgba(2,6,23,0.06)">
+            <div style="font-weight:800">Premium</div>
+            <div class="small">Everything in Free + hidden-fee scanner, priority support & group tools</div>
+            <div style="margin-top:12px"><button class="btn">Get Premium</button></div>
+          </div>
+
+          <div style="background:white;padding:18px;border-radius:12px;flex:1;min-width:220px">
+            <div style="font-weight:800">Business</div>
+            <div class="small">For travel managers — corporate controls, travel policy enforcement & reporting</div>
+            <div style="margin-top:12px"><button class="btn-outline">Contact sales</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="download" style="margin-top:26px;background:linear-gradient(90deg,rgba(15,126,241,0.06),rgba(13,110,74,0.02));padding:18px;border-radius:12px">
+        <h2>Ready to travel better?</h2>
+        <p class="small">Download the AI Travel Assistant and start planning your stress-free trip.</p>
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+          <button class="btn">Download on App Store</button>
+          <button class="btn">Get it on Google Play</button>
+
+          <form onsubmit="event.preventDefault();subscribe();" style="margin-left:18px;display:flex;gap:8px;align-items:center">
+            <input id="email" type="email" placeholder="Enter email for early access" style="padding:10px;border-radius:8px;border:1px solid #e6eef9" required />
+            <button class="btn-outline">Get early access</button>
+          </form>
+        </div>
+      </section>
+
+      <section style="margin-top:18px">
+        <h3>FAQ</h3>
+        <div class="faq">
+          <dt>Does the app charge hidden fees?</dt>
+          <dd class="small">No — our hidden-fee scanner flags and compares total cost before booking.</dd>
+          <dt>Is support available internationally?</dt>
+          <dd class="small">Yes — 24/7 in-app support in multiple languages for covered regions.</dd>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <div style="font-weight:800">AI Travel Assistant</div>
+          <div class="small">© 2025 AI Travel Assistant — All rights reserved</div>
+        </div>
+        <div class="small">Follow us: @AITravelAssist</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function scrollToSection(id){
+      document.getElementById(id)?.scrollIntoView({behavior:'smooth'});
+    }
+    function subscribe(){
+      const email = document.getElementById('email').value;
+      alert('Thanks! We\'ll send early access details to ' + email);
+      document.getElementById('email').value = '';
+    }
+  </script>
+
+  <!--
+    SOCIAL MEDIA KIT (copy + posts) - included in this single file for easy copy/paste.
+
+    Brand name: AI Travel Assistant
+    Handle suggestions: @AITravelAssist (X/Threads/IG), LinkedIn: AI Travel Assistant
+
+    Short bios (for profile pages):
+    - Twitter/X & Threads (160 chars): "Your smart travel companion — personalized itineraries, hidden-fee alerts, eco-stay recommendations & 24/7 real-time support. Travel smarter."
+    - Instagram (150 chars): "Plan, book & travel without surprises. Personalized itineraries, fee alerts & eco picks. #TravelBetter"
+    - LinkedIn (220 chars): "AI Travel Assistant provides personalized trip planning, transparent price comparisons, and 24/7 traveler support. Built for leisure and corporate travelers seeking efficient, sustainable journeys."
+
+    Pinned post / About (short):
+    "Tired of surprise fees and juggling apps? Meet AI Travel Assistant — an all-in-one travel app that plans itineraries, detects hidden charges and offers 24/7 help. Download now."
+
+    Content calendar — first 6 posts (use images of destinations, app UI screenshots):
+    1) Launch announcement (hero image + app mock): "Say hello to stress-free travel. AI Travel Assistant is live — download now! #TravelBetter #AI"
+    2) Hidden-fee explainer (graphic): "How hidden fees sneak into bookings — and how we stop them. #TravelTips"
+    3) Eco stays spotlight (carousel): "Travel greener — curated eco-friendly stays for mindful travelers. #SustainableTravel"
+    4) Customer story (short video testimonial): "See how Priya saved 25% on her solo trip using the app. #CustomerStory"
+    5) Feature deep-dive (short reel): "One-tap rebooking for flight delays — watch how it works. #TravelHacks"
+    6) FAQ / AMA post: "Ask us anything about planning your next trip — our team will answer live."
+
+    First message for DMs / quick replies:
+    "Thanks for reaching out! Tell us where you're going and your travel dates — we'll create an optimized itinerary and find the best total-cost options."
+
+    Suggested hashtags:
+    #TravelBetter #NoHiddenFees #SustainableTravel #AIAssistant #TravelHacks #TripPlanning
+
+    PROFILE & COVER guidelines:
+    - Profile image: Simple logo with "AI" lettermark on gradient background (48x48 min)
+    - Cover/banner: App mock + tagline "Smarter travel, zero surprises" (1500x500 px)
+
+    Basic SEO keywords to use across site: "travel app", "AI travel assistant", "hidden fee travel", "eco-friendly stays", "real-time travel support".
+  -->
+</body>
+</html>
